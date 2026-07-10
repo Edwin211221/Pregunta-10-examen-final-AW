@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+
+# Binarios
+bin/
+obj/
+
+# Archivos de usuario
+*.user
+*.suo
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Node (por si luego agregas algo)
+node_modules/

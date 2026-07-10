@@ -1,0 +1,38 @@
+@model TiendaMascotasWeb.Models.Venta
+
+<h2>Eliminar Venta</h2>
+
+<h4>¿Desea eliminar esta venta?</h4>
+
+<hr/>
+
+<dl class="row">
+
+<dt class="col-sm-3">Cliente</dt>
+<dd class="col-sm-9">@Model.Cliente?.Nombre</dd>
+
+<dt class="col-sm-3">Producto</dt>
+<dd class="col-sm-9">@Model.Producto?.Nombre</dd>
+
+<dt class="col-sm-3">Fecha</dt>
+<dd class="col-sm-9">@Model.Fecha.ToShortDateString()</dd>
+
+<dt class="col-sm-3">Total</dt>
+<dd class="col-sm-9">$ @Model.Total</dd>
+
+</dl>
+
+<form asp-action="Delete">
+
+<input asp-for="VentaId" type="hidden"/>
+
+<button class="btn btn-danger">
+Eliminar
+</button>
+
+<a asp-action="Index"
+class="btn btn-secondary">
+Cancelar
+</a>
+
+</form>

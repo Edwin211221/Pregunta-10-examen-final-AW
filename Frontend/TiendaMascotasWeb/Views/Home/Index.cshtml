@@ -1,0 +1,143 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="text-center mb-5">
+
+<h1 class="display-4">
+
+🐶 Sistema de Gestión de Tienda de Mascotas
+
+</h1>
+
+<p>
+
+Administración de Productos, Clientes, Mascotas y Ventas
+
+</p>
+
+</div>
+
+<div class="row">
+
+<div class="col-md-3">
+
+<div class="card shadow">
+
+<div class="card-body text-center">
+
+<i class="bi bi-box display-4 text-primary"></i>
+
+<h4>Productos</h4>
+
+<p>
+
+Administración del inventario.
+
+</p>
+
+<a asp-controller="Productos"
+asp-action="Index"
+class="btn btn-primary">
+
+Ingresar
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow">
+
+<div class="card-body text-center">
+
+<i class="bi bi-heart display-4 text-danger"></i>
+
+<h4>Mascotas</h4>
+
+<p>
+
+Registro de mascotas.
+
+</p>
+
+<a asp-controller="Mascotas"
+asp-action="Index"
+class="btn btn-danger">
+
+Ingresar
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow">
+
+<div class="card-body text-center">
+
+<i class="bi bi-people display-4 text-success"></i>
+
+<h4>Clientes</h4>
+
+<p>
+
+Gestión de clientes.
+
+</p>
+
+<a asp-controller="Clientes"
+asp-action="Index"
+class="btn btn-success">
+
+Ingresar
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow">
+
+<div class="card-body text-center">
+
+<i class="bi bi-cart-check display-4 text-warning"></i>
+
+<h4>Ventas</h4>
+
+<p>
+
+Administración de ventas.
+
+</p>
+
+<a asp-controller="Ventas"
+asp-action="Index"
+class="btn btn-warning">
+
+Ingresar
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>

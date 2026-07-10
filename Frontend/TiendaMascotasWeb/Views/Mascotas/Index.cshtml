@@ -1,0 +1,72 @@
+@model IEnumerable<TiendaMascotasWeb.Models.Mascota>
+
+<h2>Mascotas</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-success">
+        Nueva Mascota
+    </a>
+</p>
+
+<table class="table table-bordered table-striped">
+
+<thead>
+
+<tr>
+
+<th>Especie</th>
+
+<th>Raza</th>
+
+<th>Edad</th>
+
+<th>Precio</th>
+
+<th>Acciones</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+@foreach(var item in Model)
+{
+<tr>
+
+<td>@item.Especie</td>
+
+<td>@item.Raza</td>
+
+<td>@item.Edad</td>
+
+<td>$ @item.Precio</td>
+
+<td>
+
+<a asp-action="Edit"
+asp-route-id="@item.MascotaId"
+class="btn btn-warning">
+Editar
+</a>
+
+<a asp-action="Details"
+asp-route-id="@item.MascotaId"
+class="btn btn-info">
+Detalles
+</a>
+
+<a asp-action="Delete"
+asp-route-id="@item.MascotaId"
+class="btn btn-danger">
+Eliminar
+</a>
+
+</td>
+
+</tr>
+}
+
+</tbody>
+
+</table>

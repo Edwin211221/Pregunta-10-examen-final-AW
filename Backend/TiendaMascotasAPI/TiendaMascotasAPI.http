@@ -1,0 +1,6 @@
+@TiendaMascotasAPI_HostAddress = http://localhost:5101
+
+GET {{TiendaMascotasAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

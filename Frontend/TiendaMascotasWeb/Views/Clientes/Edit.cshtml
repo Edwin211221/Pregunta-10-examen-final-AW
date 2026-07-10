@@ -1,0 +1,37 @@
+@model TiendaMascotasWeb.Models.Cliente
+
+<h2>Editar Cliente</h2>
+
+<form asp-action="Edit">
+
+    <!-- Se agrega el campo oculto con el ID dentro del form -->
+    <input asp-for="ClienteId" type="hidden"/>
+
+    <div class="mb-3">
+        <label>Nombre</label>
+        <input asp-for="Nombre" class="form-control"/>
+    </div>
+
+    <div class="mb-3">
+        <label>Teléfono</label>
+        <input asp-for="Telefono" class="form-control"/>
+    </div>
+
+    <div class="mb-3">
+        <label>Email</label>
+        <input asp-for="Email" class="form-control"/>
+    </div>
+
+    <div class="mb-3">
+        <label>Dirección</label>
+        <input asp-for="Direccion" class="form-control"/>
+    </div>
+
+    <!-- Se actualiza el texto del botón -->
+    <button class="btn btn-primary">
+        Actualizar
+    </button>
+
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+
+</form>

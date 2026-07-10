@@ -1,0 +1,76 @@
+@model TiendaMascotasWeb.Models.Mascota
+
+@{
+    ViewData["Title"] = "Detalle Mascota";
+}
+
+<h2>Detalle de la Mascota</h2>
+
+<hr/>
+
+<dl class="row">
+
+    <dt class="col-sm-3">
+
+        Especie
+
+    </dt>
+
+    <dd class="col-sm-9">
+
+        @Model.Especie
+
+    </dd>
+
+    <dt class="col-sm-3">
+
+        Raza
+
+    </dt>
+
+    <dd class="col-sm-9">
+
+        @Model.Raza
+
+    </dd>
+
+    <dt class="col-sm-3">
+
+        Edad
+
+    </dt>
+
+    <dd class="col-sm-9">
+
+        @Model.Edad años
+
+    </dd>
+
+    <dt class="col-sm-3">
+
+        Precio
+
+    </dt>
+
+    <dd class="col-sm-9">
+
+        $ @Model.Precio
+
+    </dd>
+
+</dl>
+
+<a asp-action="Edit"
+   asp-route-id="@Model.MascotaId"
+   class="btn btn-warning">
+
+    Editar
+
+</a>
+
+<a asp-action="Index"
+   class="btn btn-secondary">
+
+    Regresar
+
+</a>

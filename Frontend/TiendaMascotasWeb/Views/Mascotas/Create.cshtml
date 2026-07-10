@@ -1,0 +1,36 @@
+@model TiendaMascotasWeb.Models.Mascota
+
+<h2>Nueva Mascota</h2>
+
+<form asp-action="Create">
+
+<div class="mb-3">
+<label>Especie</label>
+<input asp-for="Especie" class="form-control"/>
+</div>
+
+<div class="mb-3">
+<label>Raza</label>
+<input asp-for="Raza" class="form-control"/>
+</div>
+
+<div class="mb-3">
+<label>Edad</label>
+<input asp-for="Edad" class="form-control"/>
+</div>
+
+<div class="mb-3">
+<label>Precio</label>
+<input asp-for="Precio" class="form-control"/>
+</div>
+
+<button class="btn btn-primary">
+Guardar
+</button>
+
+<a asp-action="Index"
+class="btn btn-secondary">
+Cancelar
+</a>
+
+</form>

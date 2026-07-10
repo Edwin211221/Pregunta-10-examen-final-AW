@@ -1,0 +1,82 @@
+@model TiendaMascotasWeb.Models.Mascota
+
+@{
+    ViewData["Title"] = "Eliminar Mascota";
+}
+
+<h2>Eliminar Mascota</h2>
+
+<h4>¿Está seguro de eliminar este registro?</h4>
+
+<hr/>
+
+<dl class="row">
+
+    <dt class="col-sm-3">
+
+        Especie
+
+    </dt>
+
+    <dd class="col-sm-9">
+
+        @Model.Especie
+
+    </dd>
+
+    <dt class="col-sm-3">
+
+        Raza
+
+    </dt>
+
+    <dd class="col-sm-9">
+
+        @Model.Raza
+
+    </dd>
+
+    <dt class="col-sm-3">
+
+        Edad
+
+    </dt>
+
+    <dd class="col-sm-9">
+
+        @Model.Edad años
+
+    </dd>
+
+    <dt class="col-sm-3">
+
+        Precio
+
+    </dt>
+
+    <dd class="col-sm-9">
+
+        $ @Model.Precio
+
+    </dd>
+
+</dl>
+
+<form asp-action="Delete">
+
+    <input asp-for="MascotaId" type="hidden"/>
+
+    <button class="btn btn-danger">
+
+        Eliminar
+
+    </button>
+
+    <a asp-action="Index"
+       class="btn btn-secondary">
+
+        Cancelar
+
+    </a>
+
+</form>
